@@ -77,7 +77,7 @@ docker run -it --rm python:alpine python
 
 выйти из контейнера по `exit`
 
-![alt text](image.png)
+![alt text](/Dockers/img/Pyton%203.png)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 
