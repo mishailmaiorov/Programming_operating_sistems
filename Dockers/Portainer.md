@@ -81,7 +81,7 @@ docker logs portainer
 
 ![alt text](/Dockers/img/Portainer%204.png)
 
-![alt text](image.png)
+![alt text](/Dockers/img/Portainer%205.png)
 
 Альтернатива: без токена
 ```shell
