@@ -27,6 +27,8 @@ netstat -tuln | grep :8088
 netstat -aon | findstr :8088
 ```
 
+![alt text](./img/WTD%201.png)
+
 Загрузить образ и запустить контейнера
 ```shell
 docker run -d -p 8088:80 --name welcome-to-docker docker/welcome-to-docker
@@ -39,6 +41,9 @@ docker run -d -p 8088:80 --name welcome-to-docker docker/welcome-to-docker
 ```shell
 docker exec -it welcome-to-docker /bin/sh
 ```
+
+![alt text](./img/WTD%202.png)
+
 или
 ```shell
 MSYS_NO_PATHCONV=1 docker exec -it welcome-to-docker /bin/sh
@@ -50,32 +55,55 @@ MSYS_NO_PATHCONV=1 docker exec -it welcome-to-docker /bin/sh
 ```shell
 uname -a
 ```
+
+![alt text](./img/WTD%203.png)
+
 ```shell
 cat /etc/os-release
 ```
+
+![alt text](./img/WTD%204.png)
+
 Диспетчер ресурсов
 ```shell
 top
 ```
+
+![alt text](./img/WTD%205.png)
+
 ```shell
 tree
 ```
+
+![alt text](./img/WTD%206.png)
+
 Обновить источники приложений
 ```shell
 apk update && apk upgrade
 ```
+
+![alt text](./img/WTD%207.png)
+
 Установить приложение
 ```shell
 apk add fastfetch
 ```
+
+![alt text](./img/WTD%208.png)
+
 Запустить приложение
 ```shell
 fastfetch
 ```
+
+![alt text](./img/WTD%209.png)
+
 Выйти из контейнера
 ```shell
 exit
 ```
+
+![alt text](./img/WTD%2010.png)
 
 Результаты работы с проектом прислать в виде ссылки на `README.md` с оформленным в **Markdowd** текстом с скриншотами по примеру с **Nginx**
 
