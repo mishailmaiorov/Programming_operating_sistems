@@ -15,5 +15,5 @@ Data
 <p>Проекты</p>
 
 - [Ai-site](https://github.com/mishailmaiorov/new_site.git)
-- [Командная работа](https://github.com/RsD1g/GitHubPortfolio.git)
+- [Командная работа](https://github.com/RsD1g/MHelper)
 - [Лабораторные по Docker](/Dockers/)
