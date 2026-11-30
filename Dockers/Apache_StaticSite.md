@@ -16,13 +16,17 @@
 mkdir my-site && cd my-site && touch index.html
 ```
 
+![alt text](./img/ASS%201.png)
+
 ```shell
 echo '<h1>Hello Docker!</h1>' > index.html
 ```
 
-![alt text](/Dockers/img/A+SS%201.png)
+![alt text](./img/ASS%202.png)
 
 > Чтобы в веб-странице поддерживался русский язык, вставьте тэг `<meta charset="UTF-8">`
+
+![alt text](./img/ASS%203.png)
 
 #### Запустите **Apache** с монтированием папки (для Windows)
 
@@ -57,10 +61,16 @@ docker run -d \
   httpd:alpine
 ```
 
+![alt text](./img/ASS%204.png)
+
 [Откройте: http://localhost:8081](http://localhost:8081)
+
+![alt text](./img/ASS%205.png)
 
 Для изменения содержимого `index.html` выполните его редайтирование в **VS Code** из папки `my-site` на вашем компьютере (не внутри контейнера!)
 
 Если по этому адресу будет откраться другая страница, то выполните `Ctrl+SHift+R` для VS Code и `Ctrl+R` в обычном браузере.
+
+![alt text](./img/ASS%206.png)
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!
