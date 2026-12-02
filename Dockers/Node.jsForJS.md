@@ -14,27 +14,27 @@
 docker run -it --rm node:alpine node
 ```
 
-![alt text](/Dockers/img/NjFJS%201.png)
+![alt text](./img/NJS%201.png)
 
 И запустить скрипт
 ```shell
 console.log('Hello from Docker!');
 ```
 
-![alt text](/Dockers/img/NjFJS%202.png)
+![alt text](./img/NJS%202.png)
 
 Для выхода из консоли
 ```shell
 .exit
 ```
 
-![alt text](/Dockers/img/NjFJS%203.png)
+![alt text](./img/NJS%203.png)
 
 или
 ```shell
 docker run --rm node:alpine node -e "console.log('Hello')"
 ```
 
-![alt text](/Dockers/img/NjFJS%204.png)
+![alt text](./img/NJS%204.png)
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!
