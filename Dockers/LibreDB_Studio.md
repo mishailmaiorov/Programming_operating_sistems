@@ -28,9 +28,10 @@ docker run -d \
   -e JWT_SECRET=your-random-32-char-secret-string \
   ghcr.io/libredb/libredb-studio:latest
 ```
-где `admin@example.com` и `YourStrongPassword` ваши email и пароль
 
-Обезятельно задайте вопрос Ai-боту - "Что ты умеешь?"!
+![alt text](./img/LibreDB%204.png)
+
+где `admin@example.com` и `YourStrongPassword` ваши email и пароль
 
 Чтобы выйти из проекта в консоле, выполните `Ctrl+C`
 
