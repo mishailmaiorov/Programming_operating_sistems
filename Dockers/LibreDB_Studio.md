@@ -9,6 +9,11 @@
 ```shell
 docker run -p 3000:3000 ghcr.io/libredb/libredb-studio:latest
 ```
+
+![alt text](./img/LibreDB%202.png)
+
+![alt text](./img/LibreDB%203.png)
+
 ![alt text](/Dockers/img/LibreDB%201.png)
 
 в консоле вы увидите сгенерированные автоматически e-mail и пароль, которые введёте в Sing In интерфейса приложения в [браузере http://localhost:3000](http://localhost:3000)
