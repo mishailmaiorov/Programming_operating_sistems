@@ -5,4 +5,4 @@
 - [Привет, Docker! 🐳](./hello-world/hello-world.md)
 - [Статический сайт на веб-сервере Nginx](./my-website/my-site.md)
 - [Простое приложение на Python](./my-python-app/Python.md)
-- [Flask+Python (мини-проект)]()
+- [Flask+Python (мини-проект)](./simple_flask_app/Flask+Python_Mini.md)
