@@ -13,6 +13,8 @@ mkdir -p hello-world && touch hello-world/Dockerfile && cd hello-world
 
 ![alt text](./1.png)
 
+![alt text](./3.png)
+
 Содержимое файла `Dockerfile`
 ```dockerfile
 # Используем минимальный базовый образ Alpine Linux
@@ -20,8 +22,7 @@ FROM alpine:latest
 # Команда, которая выполнится при запуске контейнера
 CMD ["echo", "Привет, Docker! 🐳"]
 ```
-![alt text](./3.png)
-![alt text](./2.png)
+
 
 В командной строке, находясь в папке `hello-world`, выполнить:
 ```shell

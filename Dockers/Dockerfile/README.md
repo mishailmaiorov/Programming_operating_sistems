@@ -1,1 +1,6 @@
+### Лабораторные работы Docker Dockerfile CLI
+(CLI - command line interface, командная строка)
+- [Что такое Dockerfile?](./DockerfileInfo.md)
+#
 - [Привет, Docker! 🐳](./hello-world/hello-world.md)
+- [Статический сайт на веб-сервере Nginx](./my-website/my-site.md)
