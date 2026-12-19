@@ -103,7 +103,7 @@ docker run -d -p 8081:80 --name myapp myapp
 
 После запуска откройте браузер по адресу [http://localhost:8081](http://localhost:8081) — вы должны увидеть сообщение **Hello from Docker! Привет из Docker!**
 
-![alt text](image.png)
+![alt text](./4.png)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 
